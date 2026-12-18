@@ -36,4 +36,4 @@
 
 Общие функциональные требования, которые применяются сразу к нескольким вариантам использования (уведомления, проверка актуальности решения, автоматические действия), описаны в файле [general-requirements.md](../functional-requirements/general-requirements.md).
 
-Бизнес-правила, используемые в сценариях и требованиях: [business-rules.md](../business-rules/business-rules.md).
+Бизнес-правила, используемые в сценариях и требованиях: [business-rules.md](../business-rules/README.md).
