@@ -7,7 +7,7 @@
 | Документ | Содержание | Диаграммы |
 |---|---|---|
 | [AS-IS.md](AS-IS.md) | Описание текущего бизнес-процесса: бумажное оформление заявления и пропуска | [as-is-bpmn.png](as-is-bpmn.png), исходник [as-is-bpmn.bpmn](as-is-bpmn.bpmn) |
-| [TO-BE.md](TO-BE.md) | Описание предлагаемого бизнес-процесса: электронная заявка, трёхэтапное согласование, электронный пропуск, фиксация выхода и возвращения | [to-be-bpmn.svg](to-be-bpmn.svg), [to-be-return-bpmn.svg](to-be-return-bpmn.svg), исходник [to-be-return-bpmn.bpmn](to-be-return-bpmn.bpmn) |
+| [TO-BE.md](TO-BE.md) | Описание предлагаемого бизнес-процесса: электронная заявка, трёхэтапное согласование, электронный пропуск, фиксация выхода и возвращения | [to-be-bpmn.svg](to-be-bpmn.svg), [to-be-return-bpmn.svg](to-be-return-bpmn.svg), [to-be-cancel-bpmn.svg](to-be-cancel-bpmn.svg), исходник [to-be-return-bpmn.bpmn](to-be-return-bpmn.bpmn), исходник [to-be-bpmn.bpmn](to-be-bpmn.bpmn), исходник [to-be-cancel-bpmn.bpmn](to-be-cancel-bpmn.bpmn)
 
 ## Как раздел связан с требованиями
 
