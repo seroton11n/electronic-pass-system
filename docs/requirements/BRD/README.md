@@ -12,7 +12,7 @@
 
 ### 1. Бизнес-требования
 
-Раздел: [01-Project-Concept](01-Project-Concept/README.md)
+Раздел: [01-Project-Concept](01-Project-Concept.md)
 
 1.1. Исходные данные
 
@@ -32,7 +32,7 @@
 
 ### 2. Рамки и ограничения проекта
 
-Раздел: [02-Project-Scope](02-Project-Scope/README.md)
+Раздел: [02-Project-Scope](02-Project-Scope.md)
 
 2.1. Основные функции и возможности
 
@@ -44,7 +44,7 @@
 
 ### 3. Бизнес-контекст
 
-Раздел: [03-Business-Context](03-Business-Context/README.md)
+Раздел: [03-Business-Context](03-Business-Context.md)
 
 3.1. Профили заинтересованных лиц
 
